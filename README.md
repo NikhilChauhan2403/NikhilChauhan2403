@@ -35,14 +35,18 @@
 
 ## 🚀 Featured Projects
 
-### 1. Customer Churn Prediction & Retention Analytics
+### 1. [Customer Churn Prediction & Retention Analytics](https://github.com/NikhilChauhan2403/customer-churn-prediction)
 End-to-end ML project predicting customer churn probability, identifying customer risk and explaining predictions using SHAP.
 
-### 2. California House Price Prediction
-Machine Learning application for predicting house prices using Python, Scikit-learn and Flask.
+**Tech:** Python, Scikit-learn, XGBoost, Optuna, SHAP, Streamlit.
 
-### 3. Titanic Survival Prediction
-A classification project exploring feature engineering, model optimization and predictive analytics.
+### 2. [California House Price Prediction](https://github.com/NikhilChauhan2403/california-house-price-prediction)
+A Machine Learning application for predicting house prices using a trained ML pipeline and Flask.
+
+**Tech:** Python, Scikit-learn, Flask.
+
+### 3. [SIH 2026 – MediKiosk](https://github.com/NikhilChauhan2403/SIH_26_MediKiosk)
+A project developed for Smart India Hackathon 2026.
 
 ---
 
