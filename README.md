@@ -1,195 +1,218 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=250&color=0:09090B,45:172554,100:0891B2&text=NIKHIL.exe&fontColor=E0F2FE&fontSize=75&fontAlignY=45&animation=fadeIn&stroke=06B6D4&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=250\&color=0:09090B,45:172554,100:0891B2\&text=NIKHIL.exe\&fontColor=E0F2FE\&fontSize=75\&fontAlignY=45\&animation=fadeIn\&stroke=06B6D4\&strokeWidth=1)" width="100%" />
+<!-- ============================================== -->
+<!--              NIKHIL.exe | AI LAB               -->
+<!-- ============================================== -->
 
-\<br/>
+<div align="center">
 
-### `> SYSTEM INITIALIZED...`
+# `NIKHIL.exe`
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast;Aspiring+AI+Engineer;Turning+Data+into+Intelligence;Building+Models.+Exploring+Possibilities](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=17\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=600\&lines=Machine+Learning+Enthusiast;Aspiring+AI+Engineer;Turning+Data+into+Intelligence;Building+Models.+Exploring+Possibilities)." />
+### THE AI DEVELOPER LAB
 
-\<br/>
+**Machine Learning • Artificial Intelligence • Competitive Programming**
 
-`PYTHON`   •   `C++`   •   `MACHINE LEARNING`   •   `AI`
+</div>
 
-\</div>
+```text
+Initializing NIKHIL.exe ...
+
+[ OK ] Developer profile loaded
+[ OK ] ML modules initialized
+[ OK ] Problem-solving engine activated
+[ >> ] Exploring Deep Learning...
+```
 
 ---
 
 ## `01 / WHO_AM_I`
 
-```python
-class Developer:
-
-    def __init__(self):
-        self.name = "Nikhil Chauhan"
-        self.university = "IIT (ISM) Dhanbad"
-        self.branch = "Electrical Engineering"
-        self.interests = [
-            "Machine Learning",
-            "Artificial Intelligence",
-            "Problem Solving"
-        ]
-        self.current_focus = "Deep Learning"
-
-    def mission(self):
-        return "Build intelligent systems that solve real problems."
-
-
-me = Developer()
+```text
+┌──[ NIKHIL@AI-LAB ]
+│
+├── NAME        : Nikhil Chauhan
+├── ROLE        : ML Enthusiast
+├── UNIVERSITY  : IIT (ISM) Dhanbad
+├── BRANCH      : Electrical Engineering
+├── BATCH       : 2024–2028
+├── LANGUAGES   : Python / C++
+├── STATUS      : Exploring Deep Learning
+│
+└── MISSION     : Build. Learn. Repeat.
 ```
 
-I enjoy understanding how things work, experimenting with ideas, and turning concepts into working projects.
+I'm an Electrical Engineering student at **IIT (ISM) Dhanbad**, passionate about Machine Learning, Artificial Intelligence and Competitive Programming.
 
-Currently exploring the intersection of **Machine Learning, Artificial Intelligence and Software Development.**
-
----
-
-## `02 / TECHNICAL ARSENAL`
-
-\<div align="center">
-
-### LANGUAGES
-
-\<img src="[https://skillicons.dev/icons?i=python,cpp,c&theme=dark](https://skillicons.dev/icons?i=python,cpp,c\&theme=dark)" />
-
-### MACHINE LEARNING & DATA
-
-\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn\&theme=dark)" />
-
-`NumPy`   `Pandas`   `Matplotlib`   `Seaborn`   `Optuna`   `SHAP`
-
-### TOOLS & DEVELOPMENT
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,flask&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,flask\&theme=dark)" />
-
-`Jupyter Notebook`   `Streamlit`   `Google Colab`
-
-\</div>
+I enjoy turning raw data into intelligent systems, solving algorithmic challenges and building real-world ML applications.
 
 ---
 
-## `03 / EXPERIMENTS & PROJECTS`
-
-*Ideas converted into working systems.*
-
-\<table>
-\<tr>
-\<td width="50%">
-
-### ◈ Customer Churn Analytics
-
-Predicting customer churn probability and identifying customers at risk.
-
-**Explored:**
-
-- Feature engineering
-- Model comparison and Optuna tuning
-- Classification thresholds
-- SHAP explainability
-- Streamlit deployment
-
-**Stack:** Python, Scikit-learn, XGBoost, SHAP
-
-\<a href="[https://github.com/NikhilChauhan2403/customer-churn-prediction](https://github.com/NikhilChauhan2403/customer-churn-prediction)">↗ EXPLORE PROJECT\</a>
-
-\</td>
-\<td width="50%">
-
-### ◈ California House Prediction
-
-An ML application that predicts California house prices.
-
-**Explored:**
-
-- Data preprocessing
-- Model training
-- ML pipelines
-- Flask application
-
-**Stack:** Python, Scikit-learn, Flask
-
-\<a href="[https://github.com/NikhilChauhan2403/california-house-price-prediction](https://github.com/NikhilChauhan2403/california-house-price-prediction)">↗ EXPLORE PROJECT\</a>
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
-
-### ◈ Titanic Survival Prediction
-
-A classification project focused on predicting passenger survival.
-
-**Explored:**
-
-- Feature engineering
-- Missing value handling
-- Model optimization
-- Cross-validation
-
-**Stack:** Python, Pandas, Scikit-learn
-
-\</td>
-\<td width="50%">
-
-### ◈ MediKiosk — SIH 2026
-
-A project associated with Smart India Hackathon.
-
-\<a href="[https://github.com/NikhilChauhan2403/SIH_26_MediKiosk](https://github.com/NikhilChauhan2403/SIH_26_MediKiosk)">↗ EXPLORE PROJECT\</a>
-
-\</td>
-\</tr>
-\</table>
-
----
-
-## `04 / CURRENT MISSION`
+## `02 / CURRENTLY_BUILDING`
 
 ```text
-[ACTIVE]  Machine Learning
-[ACTIVE]  Data Analysis & Predictive Modeling
-[ACTIVE]  Competitive Programming
-[NEXT]    Deep Learning
-[GOAL]    Artificial Intelligence Engineering
+[ ACTIVE DEVELOPMENT ]
+
+01  MACHINE LEARNING
+    ├── End-to-end ML applications
+    ├── Feature engineering
+    └── Model optimization
+
+02  DEEP LEARNING
+    ├── Neural network fundamentals
+    ├── TensorFlow
+    └── Learning by implementation
+
+03  COMPETITIVE PROGRAMMING
+    ├── Advanced Data Structures
+    ├── Graph Algorithms
+    └── Dynamic Programming
 ```
 
-I believe the best way to learn technology is to build with it.
+> Current objective: Build intelligent systems instead of just learning theory.
 
 ---
 
-## `05 / GITHUB TELEMETRY`
+## `03 / TECH_STACK`
 
-\<div align="center">
+### Programming Languages
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=NikhilChauhan2403&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=NikhilChauhan2403\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=09090B\&title_color=22D3EE\&icon_color=22D3EE\&text_color=CBD5E1)" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilChauhan2403&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=22D3EE&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilChauhan2403\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=09090B\&title_color=22D3EE\&text_color=CBD5E1)" />
+### Machine Learning & Data Science
 
-\<br/>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=NikhilChauhan2403&theme=tokyonight&hide_border=true&background=09090B&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE](https://streak-stats.demolab.com?user=NikhilChauhan2403\&theme=tokyonight\&hide_border=true\&background=09090B\&ring=22D3EE\&fire=22D3EE\&currStreakLabel=22D3EE)" />
+### ML Tools
 
-\</div>
+![Optuna](https://img.shields.io/badge/Optuna-262626?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-FF5722?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
-## `06 / ESTABLISH CONNECTION`
+## `04 / PROJECT_ARCHIVE`
 
-\<div align="center">
+### 01. Customer Churn Prediction & Retention Analytics
 
-\<a href="[https://github.com/NikhilChauhan2403](https://github.com/NikhilChauhan2403)"> \<img src="[https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge\&logo=github\&logoColor=22D3EE)" /> \</a>
+An end-to-end ML application that predicts customer churn probability, identifies high-risk customers and explains model predictions.
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=22D3EE](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=22D3EE)" /> \</a>
+- Exploratory Data Analysis
+- Feature engineering
+- Multiple model comparison
+- Hyperparameter optimization using Optuna
+- Model explainability using SHAP
+- Interactive Streamlit application
 
-\<br/>\<br/>
+**Stack:** Python · Scikit-learn · XGBoost · Optuna · SHAP · Streamlit
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:09090B&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,100:09090B\&height=100\&section=footer)" width="100%" />
+### 02. California House Price Prediction
 
-### `END OF TRANSMISSION`
+A machine learning web application that predicts house prices using housing data.
 
-**Curiosity is my fuel. Code is my language. Intelligence is my destination.**
+- Data preprocessing
+- Regression model development
+- ML pipeline
+- Flask web application
 
-\<sub>Designed & built by Nikhil Chauhan | Always learning. Always building.\</sub>
+**Stack:** Python · Pandas · Scikit-learn · Flask
 
-\</div>
+### 03. Titanic Survival Prediction
+
+A classification project focused on predicting passenger survival using the Titanic dataset.
+
+- Missing value imputation
+- Feature engineering
+- Model comparison
+- Hyperparameter tuning
+- Kaggle competition practice
+
+**Stack:** Python · Pandas · Scikit-learn · Optuna
+
+---
+
+## `05 / COMPETITIVE_PROGRAMMING`
+
+```text
+┌──[ CP TERMINAL ]
+│
+├── PRIMARY LANGUAGE : C++
+├── PLATFORM         : Codeforces
+├── FOCUS            : DSA & Algorithms
+│
+└── STATUS           : Grinding...
+```
+
+**Areas of interest**
+
+- Data Structures
+- Dynamic Programming
+- Graph Algorithms
+- Segment Trees
+- Binary Search
+- Bit Manipulation
+
+---
+
+## `06 / ACHIEVEMENTS`
+
+```text
+[ MILESTONES ]
+
+01  ALGO UTSAV — NIT ROURKELA
+    └── Rank 42
+
+02  KAGGLE
+    └── Hands-on ML competition experience
+
+03  IIT (ISM) DHANBAD
+    └── Electrical Engineering | 2024–2028
+```
+
+---
+
+## `07 / LEARNING_PATH`
+
+- [x] Python Programming
+- [x] Data Analysis
+- [x] Machine Learning Fundamentals
+- [x] End-to-End ML Projects
+- [ ] Deep Learning
+- [ ] Computer Vision
+- [ ] Natural Language Processing
+- [ ] Generative AI
+- [ ] MLOps
+
+---
+
+## `08 / CONNECT`
+
+<div align="center">
+
+**Interested in AI, Machine Learning or building something interesting?**
+
+[![GitHub](https://img.shields.io/badge/GitHub-NikhilChauhan2403-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NikhilChauhan2403)
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-nikhilchauhan24-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/nikhilchauhan24)
+
+---
+
+### `BUILD. LEARN. REPEAT.`
+
+*Curiosity starts the journey. Building takes it forward.*
+
+`NIKHIL.exe | AI DEVELOPER LAB`
+
+</div>
