@@ -1,77 +1,33 @@
 
-<!-- ============================================== -->
-<!--              NIKHIL.exe | AI LAB               -->
-<!-- ============================================== -->
-
 <div align="center">
 
-# `NIKHIL.exe`
+# 👨‍💻 Nikhil Chauhan
 
-### THE AI DEVELOPER LAB
+### AI & Machine Learning Enthusiast | Competitive Programmer
 
-**Machine Learning • Artificial Intelligence • Competitive Programming**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems;Exploring+Deep+Learning;Machine+Learning+Developer;Competitive+Programmer;Build.+Learn.+Repeat." alt="Typing introduction" />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-NikhilChauhan2403-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NikhilChauhan2403)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/nikhilchauhan24)
 
 </div>
 
-```text
-Initializing NIKHIL.exe ...
+---
 
-[ OK ] Developer profile loaded
-[ OK ] ML modules initialized
-[ OK ] Problem-solving engine activated
-[ >> ] Exploring Deep Learning...
-```
+## 🧑‍💻 About Me
+
+- 🎓 Electrical Engineering student at **IIT (ISM) Dhanbad**
+- 🤖 Passionate about Artificial Intelligence and Machine Learning
+- 🧠 Currently exploring Deep Learning and Neural Networks
+- ⚡ Competitive Programmer with a strong interest in DSA
+- 🚀 Building end-to-end Machine Learning applications
+- 💡 I believe in learning by building, experimenting and improving.
 
 ---
 
-## `01 / WHO_AM_I`
-
-```text
-┌──[ NIKHIL@AI-LAB ]
-│
-├── NAME        : Nikhil Chauhan
-├── ROLE        : ML Enthusiast
-├── UNIVERSITY  : IIT (ISM) Dhanbad
-├── BRANCH      : Electrical Engineering
-├── BATCH       : 2024–2028
-├── LANGUAGES   : Python / C++
-├── STATUS      : Exploring Deep Learning
-│
-└── MISSION     : Build. Learn. Repeat.
-```
-
-I'm an Electrical Engineering student at **IIT (ISM) Dhanbad**, passionate about Machine Learning, Artificial Intelligence and Competitive Programming.
-
-I enjoy turning raw data into intelligent systems, solving algorithmic challenges and building real-world ML applications.
-
----
-
-## `02 / CURRENTLY_BUILDING`
-
-```text
-[ ACTIVE DEVELOPMENT ]
-
-01  MACHINE LEARNING
-    ├── End-to-end ML applications
-    ├── Feature engineering
-    └── Model optimization
-
-02  DEEP LEARNING
-    ├── Neural network fundamentals
-    ├── TensorFlow
-    └── Learning by implementation
-
-03  COMPETITIVE PROGRAMMING
-    ├── Advanced Data Structures
-    ├── Graph Algorithms
-    └── Dynamic Programming
-```
-
-> Current objective: Build intelligent systems instead of just learning theory.
-
----
-
-## `03 / TECH_STACK`
+## ⚡ My Tech Arsenal
 
 ### Programming Languages
 
@@ -79,116 +35,107 @@ I enjoy turning raw data into intelligent systems, solving algorithmic challenge
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-### Machine Learning & Data Science
+### Artificial Intelligence & Machine Learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
+![Optuna](https://img.shields.io/badge/Optuna-4051B5?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=for-the-badge)
+
+### Data Science
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
-### ML Tools
+### Deployment & Development
 
-![Optuna](https://img.shields.io/badge/Optuna-262626?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-FF5722?style=for-the-badge)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-### Development Tools
-
+![Flask](https://img.shields.io/badge/Flask-181717?style=for-the-badge&logo=flask&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
-## `04 / PROJECT_ARCHIVE`
+## 🚀 Featured Projects
 
-### 01. Customer Churn Prediction & Retention Analytics
+### 📊 Customer Churn Prediction & Retention Analytics
 
-An end-to-end ML application that predicts customer churn probability, identifies high-risk customers and explains model predictions.
+An end-to-end ML application that predicts customer churn probability and explains the factors behind predictions.
 
 - Exploratory Data Analysis
-- Feature engineering
-- Multiple model comparison
-- Hyperparameter optimization using Optuna
-- Model explainability using SHAP
-- Interactive Streamlit application
+- Feature Engineering
+- Multiple Model Comparison
+- Hyperparameter Optimization using Optuna
+- Explainable AI using SHAP
+- Interactive Streamlit Dashboard
 
-**Stack:** Python · Scikit-learn · XGBoost · Optuna · SHAP · Streamlit
-
-### 02. California House Price Prediction
-
-A machine learning web application that predicts house prices using housing data.
-
-- Data preprocessing
-- Regression model development
-- ML pipeline
-- Flask web application
-
-**Stack:** Python · Pandas · Scikit-learn · Flask
-
-### 03. Titanic Survival Prediction
-
-A classification project focused on predicting passenger survival using the Titanic dataset.
-
-- Missing value imputation
-- Feature engineering
-- Model comparison
-- Hyperparameter tuning
-- Kaggle competition practice
-
-**Stack:** Python · Pandas · Scikit-learn · Optuna
+**Tech:** Python · Scikit-learn · XGBoost · Optuna · SHAP · Streamlit
 
 ---
 
-## `05 / COMPETITIVE_PROGRAMMING`
+### 🏠 California House Price Prediction
 
-```text
-┌──[ CP TERMINAL ]
-│
-├── PRIMARY LANGUAGE : C++
-├── PLATFORM         : Codeforces
-├── FOCUS            : DSA & Algorithms
-│
-└── STATUS           : Grinding...
-```
+A machine learning web application for predicting house prices using regression models.
 
-**Areas of interest**
+- Data preprocessing
+- Feature engineering
+- Regression pipeline
+- Flask web deployment
 
-- Data Structures
+**Tech:** Python · Pandas · Scikit-learn · Flask
+
+---
+
+### 🚢 Titanic Survival Prediction
+
+A Kaggle classification project focused on predicting passenger survival.
+
+- Data cleaning
+- Feature engineering
+- Model comparison
+- Hyperparameter tuning
+
+**Tech:** Python · Pandas · Scikit-learn · Optuna
+
+---
+
+## 🏆 Competitive Programming
+
+![C++](https://img.shields.io/badge/Primary_Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![DSA](https://img.shields.io/badge/Focus-DSA_&_Algorithms-6A5ACD?style=for-the-badge)
+
 - Dynamic Programming
 - Graph Algorithms
 - Segment Trees
 - Binary Search
 - Bit Manipulation
+- Data Structures
+
+[![Codeforces](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/NikhilChauhan2403)
 
 ---
 
-## `06 / ACHIEVEMENTS`
+## 🥇 Achievements
 
-```text
-[ MILESTONES ]
-
-01  ALGO UTSAV — NIT ROURKELA
-    └── Rank 42
-
-02  KAGGLE
-    └── Hands-on ML competition experience
-
-03  IIT (ISM) DHANBAD
-    └── Electrical Engineering | 2024–2028
-```
+- 🏅 **Rank 42** — AlgoUtsav, NIT Rourkela
+- 🎓 **IIT (ISM) Dhanbad** — Electrical Engineering
+- 📊 **Kaggle** — Hands-on Machine Learning Competitions
 
 ---
 
-## `07 / LEARNING_PATH`
+## 🧠 AI Learning Roadmap
 
 - [x] Python Programming
 - [x] Data Analysis
 - [x] Machine Learning Fundamentals
-- [x] End-to-End ML Projects
+- [x] Feature Engineering
+- [x] Hyperparameter Optimization
+- [x] Model Explainability
+- [x] ML Application Deployment
 - [ ] Deep Learning
 - [ ] Computer Vision
 - [ ] Natural Language Processing
@@ -197,22 +144,29 @@ A classification project focused on predicting passenger survival using the Tita
 
 ---
 
-## `08 / CONNECT`
+## 🎯 Current Mission
 
-<div align="center">
+> Build intelligent systems, solve challenging problems, and grow into an AI Engineer.
 
-**Interested in AI, Machine Learning or building something interesting?**
-
-[![GitHub](https://img.shields.io/badge/GitHub-NikhilChauhan2403-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NikhilChauhan2403)
-
-[![Kaggle](https://img.shields.io/badge/Kaggle-nikhilchauhan24-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/nikhilchauhan24)
+- 🔭 Exploring Deep Learning
+- 🌱 Learning Neural Networks
+- ⚙️ Building practical AI applications
+- 💻 Improving algorithmic problem-solving
 
 ---
 
-### `BUILD. LEARN. REPEAT.`
+## 🤝 Connect With Me
 
-*Curiosity starts the journey. Building takes it forward.*
+<div align="center">
 
-`NIKHIL.exe | AI DEVELOPER LAB`
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NikhilChauhan2403)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/nikhilchauhan24)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/NikhilChauhan2403)
+
+<br/>
+
+### ✨ Build. Learn. Repeat.
+
+**Thanks for visiting my profile!**
 
 </div>
